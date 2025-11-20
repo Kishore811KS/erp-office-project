@@ -1,0 +1,145 @@
+/* Add these styles to your Leads.css file */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #CFD8DC;
+}
+
+.leads-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.leads-table th, 
+.leads-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ECEFF1;
+}
+
+.leads-table th {
+  background-color: #F5F7FA;
+  color: #37474F;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.leads-table tr:hover {
+  background-color: #F5F7FA;
+}
+
+.table-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.action-button {
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  transition: all 0.2s ease;
+}
+
+.action-button.view {
+  background-color: #5C6BC0;
+  color: white;
+}
+
+.action-button.view:hover {
+  background-color: #3F51B5;
+}
+
+.action-button.edit {
+  background-color: #4FC3F7;
+  color: white;
+}
+
+.action-button.edit:hover {
+  background-color: #29B6F6;
+}
+
+.action-button.delete {
+  background-color: #EF5350;
+  color: white;
+}
+
+.action-button.delete:hover {
+  background-color: #E53935;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.4em 0.8em;
+  font-size: 0.8em;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.3rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.lead-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.detail-row {
+  display: flex;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ECEFF1;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #455A64;
+  min-width: 120px;
+}
+
+.detail-value {
+  color: #37474F;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .leads-table th, 
+  .leads-table td {
+    padding: 0.75rem 0.5rem;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  
+  .action-button {
+    width: 100%;
+    padding: 0.4rem;
+    font-size: 0.75rem;
+  }
+}

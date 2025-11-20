@@ -1,0 +1,74 @@
+/* Global styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Layout for the page */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content-container {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Footer styles */
+footer {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Form container */
+.leads-history-form {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.leads-history-form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form styles */
+.leads-history-form label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.leads-history-form textarea {
+  resize: none;
+}
+
+/* Full-width textarea */
+.full-width {
+  grid-column: span 2;
+}
+
+/* Submit button */
+.leads-history-form button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.leads-history-form button:hover {
+  background-color: #0056b3;
+}

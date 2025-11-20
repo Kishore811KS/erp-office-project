@@ -1,0 +1,115 @@
+/* Global Form Centering Styles */
+.form-center-container {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+.form-center-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Input Group Fixes - Prevents Icon/Placeholder Overlap */
+.form-input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-input-group .input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4e54c8;
+  z-index: 2;
+}
+
+.form-input-group input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.form-input-group input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(78, 84, 200, 0.3);
+}
+
+/* Button Styles */
+.form-submit-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+  color: #4e54c8;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.form-submit-btn:hover {
+  background: #ffd700;
+}
+
+/* Utility Classes for Forms */
+.form-title {
+  color: white;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.form-footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.form-link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.form-link:hover {
+  color: #ffd700;
+}
+
+.form-link-highlight {
+  color: #ffd700;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+  .form-center-card {
+    padding: 25px 20px;
+  }
+  
+  .form-input-group input {
+    padding: 10px 15px 10px 40px;
+  }
+  
+  .form-footer-links {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+}

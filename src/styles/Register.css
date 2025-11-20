@@ -1,0 +1,103 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+.login-container {
+  background-image: url('C:\Users\mahalakshmi\Downloads\V4 Sure Erp (2)\V4 Sure Erp\erp-office-system\public\login-bg.jpg');  /* Correct path for public folder */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width:210.5vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Register Card */
+.register-card {
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  animation: fadeInUp 0.6s ease-in-out;
+}
+
+.register-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Input Group */
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input-group i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #007bff;
+  font-size: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 12px 12px 45px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+  transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+}
+
+/* Button Animation */
+.btn-animate {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-animate:hover {
+  background: #e7214c;
+  transform: translateY(-3px);
+  box-shadow: 0px 5px 15px rgba(0, 86, 179, 0.3);
+}
+
+/* Login Link */
+.login-link {
+  color: #007bff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out, text-decoration 0.3s ease-in-out;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+/* Add fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

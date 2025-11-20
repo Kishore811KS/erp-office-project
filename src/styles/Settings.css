@@ -1,0 +1,46 @@
+.settings {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.add-module {
+  margin-bottom: 20px;
+}
+
+.add-module input {
+  padding: 6px;
+  margin-right: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.add-module button {
+  padding: 6px 10px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
